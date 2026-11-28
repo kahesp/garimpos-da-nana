@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="logo.png">
+<meta property="og:image" content="https://kahesp.github.io/garimpos-da-nana/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://kahesp.github.io/garimpos-da-nana/">
+<meta property="og:site_name" content="Garimpos da Nana">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kahesp.github.io/garimpos-da-nana/thumb.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garimpos da Nana</title>
+<meta name="description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF no Mercado Livre. Corre que acaba!">
+<meta property="og:title" content="Garimpos da Nana 🌙💎 Achadinhos de Black Friday">
+<meta property="og:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF no Mercado Livre. Corre que acaba!">
+<meta property="og:type" content="website">
+<meta name="twitter:title" content="Garimpos da Nana 🌙💎 Achadinhos de Black Friday">
+<meta name="twitter:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF no Mercado Livre. Corre que acaba!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: animada e confiável, vitrine de Black Friday de uma garimpeira de ofertas
+   IDEA: vitrine com etiquetas de preço penduradas, cada produto com seu selo de desconto
+   PICTURE: a própria vitrine de produtos logo no topo, com fotos reais e etiquetas amarelas
+   COLOUR and TYPE: faixa preta Black Friday, rosa choque de destaque, amarelo de etiqueta; Archivo 900 + Inter
+   LAYOUT: título curto, filtros, grade de cards; rodapé com Instagram e aviso de afiliada */
+:root{color-scheme:light dark;--bg:light-dark(#fde2ea,#1a0f20);--card:light-dark(#fffaf4,#2a1c30);--ink:light-dark(#1a1214,#f6eef1);--mute:light-dark(#6d5a61,#b9a7ae);--line:light-dark(#f0d9e2,#3a2d33);--pink:#e8336f;--pinkd:light-dark(#c71f58,#ff6b98);--tag:#ffb703;--black:#2b1438}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--black);color:#fff;position:relative;overflow:hidden}
+header .band{padding-bottom:clamp(24px,3vw,40px)}
+.bf{display:inline-flex;align-items:center;gap:8px;background:var(--tag);color:#120d0f;font:900 14px/1 Archivo,sans-serif;padding:8px 12px;border-radius:999px}
+h1{font:900 clamp(36px,6vw,64px)/1.02 Archivo,sans-serif;margin:16px 0 10px;text-wrap:balance;letter-spacing:-.01em}
+h1 span{color:var(--pink)}
+.lead{max-width:60ch;color:#e9dbe1;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px;color:#fff}
+.stats b{font:900 28px/1 Archivo,sans-serif;color:var(--tag);display:block}
+.stats small{color:#cdb9c1;font-size:13px}
+.hero{display:flex;align-items:center;gap:clamp(18px,3vw,36px);flex-wrap:wrap}
+.logo{width:clamp(120px,16vw,170px);aspect-ratio:1;flex:none;border-radius:50%;box-shadow:0 0 0 4px var(--pink),0 10px 30px rgba(0,0,0,.35)}
+.hero>div{flex:1 1 300px}
+.tools{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tools .band{padding-block:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 420px;padding:2px}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;padding:0 16px;height:44px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+.chip:focus-visible,.ctl:focus-visible,.buy:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+.ctl{height:44px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:16px Inter,sans-serif;padding:0 12px}
+#q{flex:1 1 200px}
+#sort{flex:0 1 210px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.ph{aspect-ratio:1/1;background:#f4f4f4;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.off{position:absolute;top:12px;left:12px;background:var(--tag);color:#120d0f;font:900 16px/1 Archivo,sans-serif;padding:9px 10px 8px;border-radius:6px 6px 6px 0;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.off::before{content:"";position:absolute;left:-1px;top:50%;width:7px;height:7px;border-radius:50%;background:var(--card);transform:translate(-50%,-50%)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.brand{font-size:13px;color:var(--mute);font-weight:600}
+.name{font:700 17px/1.25 Archivo,sans-serif;margin:0}
+.old{color:var(--mute);font-size:14px;text-decoration:line-through;white-space:nowrap}
+.price{font:900 28px/1 Archivo,sans-serif;white-space:nowrap}
+.price small{font:600 13px Inter,sans-serif;color:var(--pinkd);margin-left:6px}
+.save{font-size:13px;color:var(--pinkd);font-weight:600}
+.buy{margin-top:auto;display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:var(--pink);color:#fff;text-decoration:none;font:700 16px Archivo,sans-serif}
+.buy:hover{background:#cf2560}
+.empty{text-align:center;color:var(--mute);padding:48px 0;display:none}
+.note{font-size:13px;color:var(--mute);margin:0 0 16px}
+footer{background:var(--black);color:#e9dbe1}
+footer .band{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+footer h2{font:900 26px/1.1 Archivo,sans-serif;color:#fff;margin:0 0 8px}
+footer p{margin:0 0 8px;font-size:15px}
+.ig{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:12px;background:var(--tag);color:#120d0f;font:900 16px Archivo,sans-serif;text-decoration:none;margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <div class="band"><div class="wrap">
+    <div class="hero"><img class="logo" src="logo.png" alt="Garimpos da Nana: achadinhos, ofertas e cupons"><div>
+    <span class="bf">BLACK FRIDAY</span>
+    <h1>Garimpos da <span>Nana</span></h1>
+    <p class="lead">As melhores ofertas do Mercado Livre que eu garimpei pra você: perfumes, beleza, corpo e banho, cabelo e casa. Toque em “Comprar” e vá direto pro produto.</p>
+    <div class="stats" id="stats"></div>
+    </div></div>
+  </div></div>
+</header>
+
+<div class="tools"><div class="band wrap">
+  <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
+  <input class="ctl" id="q" type="search" placeholder="Buscar produto ou marca" aria-label="Buscar">
+  <select class="ctl" id="sort" aria-label="Ordenar">
+    <option value="off">Maior desconto</option>
+    <option value="low">Menor preço</option>
+    <option value="high">Maior preço</option>
+  </select>
+</div></div>
+
+<main class="band"><div class="wrap">
+  <p class="note">Preços conferidos em 27/11/2026 à noite. Promoções e cupons podem mudar ou acabar a qualquer momento: confira o valor final no Mercado Livre.</p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty">Nenhum produto encontrado. Tente outra busca ou categoria.</p>
+</div></main>
+
+<footer><div class="band wrap">
+  <div>
+    <h2>🌙 Garimpado pela Nana 💎</h2>
+    <p>Todo dia tem oferta nova. Me siga no Instagram e entre no grupo VIP pelo link na bio pra não perder nenhuma.</p>
+    <a class="ig" href="https://www.instagram.com/garimpos_da_nana_br/">@garimpos_da_nana_br</a>
+  </div>
+  <div>
+    <h2>Transparência</h2>
+    <p>Os links desta página são de afiliada do Mercado Livre. Você não paga nada a mais por isso, e ainda ajuda a Nana a continuar garimpando.</p>
+    <p>Compra, entrega e garantia são feitas direto pelo Mercado Livre.</p>
+  </div>
+</div></footer>
+
+<script>
+{
+const P=[{"n": "Glamour Midnight Colônia 75ml", "b": "O Boticário", "c": "perfumes", "o": 199.9, "p": 99.9, "note": "", "u": "https://meli.la/2FydGYq", "img": "img/97296b65.jpg"}, {"n": "Lescent Nº2 Délicate Londres 25ml", "b": "Lescent", "c": "perfumes", "o": 56.9, "p": 24.9, "note": "", "u": "https://meli.la/1v2gfBN", "img": "img/a7bd25fd.jpg"}, {"n": "Body Splash Luna 200ml", "b": "Natura", "c": "perfumes", "o": 92.9, "p": 37.16, "note": "no Pix", "u": "https://meli.la/2FdrPei", "img": "img/3f892080.jpg"}, {"n": "Biografia Caminhos Feminino 100ml", "b": "Natura", "c": "perfumes", "o": 56.9, "p": 22.76, "note": "no Pix", "u": "https://meli.la/1CtwPmG", "img": "img/baf2a5e1.jpg"}, {"n": "Ilía Flor de Laranjeira Deo Parfum 50ml", "b": "Natura", "c": "perfumes", "o": 129.9, "p": 107.8, "note": "", "u": "https://meli.la/31LgaxP", "img": "img/62615156.jpg"}, {"n": "Connexion Desodorante Colônia 100ml", "b": "O Boticário", "c": "perfumes", "o": 179.9, "p": 84.9, "note": "", "u": "https://meli.la/1FZBs9P", "img": "img/1808808e.jpg"}, {"n": "Homem Aromáticos Deo Colônia 100ml", "b": "Natura", "c": "perfumes", "o": 214.9, "p": 93.0, "note": "", "u": "https://meli.la/1TVMcpE", "img": "img/092f71e7.jpg"}, {"n": "Cetaphil Loção Hidratante 1 litro", "b": "Cetaphil", "c": "corpo", "o": 205.9, "p": 97.84, "note": "no Pix", "u": "https://meli.la/1wd7X6c", "img": "img/d7018286.jpg"}, {"n": "Cetaphil Creme Hidratante 453g", "b": "Cetaphil", "c": "corpo", "o": 134.9, "p": 66.4, "note": "no Pix", "u": "https://meli.la/2NijkC4", "img": "img/d41e7c83.jpg"}, {"n": "Hidratante Perfumado Ilía Completa 80g", "b": "Natura", "c": "corpo", "o": 39.3, "p": 18.86, "note": "no Pix", "u": "https://meli.la/2H9Yu28", "img": "img/70a947c0.jpg"}, {"n": "Sabonete Líquido Tododia Noz Pecã e Cacau 300ml", "b": "Natura", "c": "corpo", "o": 50.9, "p": 27.28, "note": "no Pix", "u": "https://meli.la/26ZWVra", "img": "img/d0f082df.jpg"}, {"n": "Creme Tododia Maçã Caramelada e Baunilha 400ml", "b": "Natura", "c": "corpo", "o": 78.9, "p": 37.24, "note": "no Pix", "u": "https://meli.la/2P2hV43", "img": "img/e7f71120.jpg"}, {"n": "Creme Tododia Pistache 400ml", "b": "Natura", "c": "corpo", "o": 79.9, "p": 38.28, "note": "no Pix", "u": "https://meli.la/11Mb6gc", "img": "img/cbd79a4c.jpg"}, {"n": "Esfoliante Tododia Morango e Baunilha 190g", "b": "Natura", "c": "corpo", "o": 50.9, "p": 20.36, "note": "no Pix", "u": "https://meli.la/2yjaLzU", "img": "img/09b12689.jpg"}, {"n": "Sabonete Líquido Papai e Bebê 100ml", "b": "Natura", "c": "bebe", "o": 26.2, "p": 15.5, "note": "", "u": "https://meli.la/1diuw1P", "img": "img/947213be.jpg"}, {"n": "Óleo Capilar Oil Reflections 100ml", "b": "Wella", "c": "cabelo", "o": 68.31, "p": 54.65, "note": "no Pix", "u": "https://meli.la/14topWo", "img": "img/db5f1710.jpg"}, {"n": "Máscara Siàge Hidratação Micelar 250g", "b": "Eudora", "c": "cabelo", "o": 89.99, "p": 38.49, "note": "", "u": "https://meli.la/19Gojro", "img": "img/6af8b67d.jpg"}, {"n": "Máscara Siàge Acelera o Crescimento 250g", "b": "Eudora", "c": "cabelo", "o": 74.99, "p": 39.92, "note": "no Pix", "u": "https://meli.la/1gp4x3p", "img": "img/fa71f97e.jpg"}, {"n": "Kit 5 Potes Herméticos Freezer e Micro-ondas", "b": "Aero Home", "c": "casa", "o": 34.89, "p": 31.25, "note": "no Pix", "u": "https://meli.la/2RG9RN3", "img": "img/0ca8b15c.jpg"}, {"n": "Sanduicheira Grill Antiaderente 750W", "b": "Goo&Go", "c": "casa", "o": 69.9, "p": 52.99, "note": "", "u": "https://meli.la/2Lqn3Rj", "img": "img/b27195a9.jpg"}, {"n": "Chaleira Elétrica Inox 1,8L 1500W", "b": "Mundilar", "c": "casa", "o": 59.9, "p": 38.67, "note": "com cupom", "u": "https://meli.la/1ub4iAE", "img": "img/82a0a3ed.jpg"}, {"n": "Assadeiras Oval Opaline 3 peças", "b": "Marinex", "c": "casa", "o": 69.9, "p": 39.9, "note": "", "u": "https://meli.la/1dhh5Aj", "img": "img/539d5a29.jpg"}, {"n": "Kit 5 Tapetes de Banheiro Felpudos 45x70cm", "b": "Algodão", "c": "casa", "o": 43.9, "p": 35.91, "note": "no Pix", "u": "https://meli.la/27Qnjui", "img": "img/a8a9652c.jpg"}];
+const CATS=[["todos","Todos"],["perfumes","Perfumes"],["corpo","Corpo e banho"],["cabelo","Cabelo"],["casa","Casa e cozinha"],["bebe","Bebê"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+P.forEach(p=>p.pct=Math.round((1-p.p/p.o)*100));
+let cat="todos",q="",sort="off";
+const grid=document.getElementById("grid"),chips=document.getElementById("chips"),empty=document.getElementById("empty");
+const best=P.reduce((a,b)=>b.pct>a.pct?b:a);
+document.getElementById("stats").innerHTML=
+ `<div><b>${P.length}</b><small>ofertas garimpadas</small></div>`+
+ `<div><b>até ${best.pct}%</b><small>de desconto</small></div>`+
+ `<div><b>${brl(Math.min(...P.map(p=>p.p)))}</b><small>a partir de</small></div>`;
+function drawChips(){
+  chips.innerHTML=CATS.filter(([k])=>k==="todos"||P.some(p=>p.c===k)).map(([k,l])=>
+   `<button class="chip" data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("");
+}
+function draw(){
+  const t=q.trim().toLowerCase();
+  let L=P.filter(p=>(cat==="todos"||p.c===cat)&&(!t||(p.n+" "+p.b).toLowerCase().includes(t)));
+  L.sort(sort==="off"?(a,b)=>b.pct-a.pct:sort==="low"?(a,b)=>a.p-b.p:(a,b)=>b.p-a.p);
+  grid.innerHTML=L.map(p=>`<article class="card">
+    <div class="ph"><img src="${p.img}" alt="${esc(p.n)}" loading="lazy"></div>
+    <span class="off">-${p.pct}%</span>
+    <div class="body">
+      <span class="brand">${esc(p.b)}</span>
+      <h3 class="name">${esc(p.n)}</h3>
+      <span class="old">de ${brl(p.o)}</span>
+      <span class="price">${brl(p.p)}${p.note?`<small>${esc(p.note)}</small>`:""}</span>
+      <span class="save">Economia de ${brl(p.o-p.p)}</span>
+      <a class="buy" href="${esc(p.u)}" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+    </div></article>`).join("");
+  empty.style.display=L.length?"none":"block";
+}
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.k;drawChips();draw()});
+document.getElementById("q").addEventListener("input",e=>{q=e.target.value;draw()});
+document.getElementById("sort").addEventListener("change",e=>{sort=e.target.value;draw()});
+drawChips();draw();
+}
+</script>
+</body>
+</html>
