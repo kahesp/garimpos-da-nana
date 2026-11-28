@@ -13,12 +13,12 @@
 <meta name="twitter:image" content="https://kahesp.github.io/garimpos-da-nana/thumb.jpg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Garimpos da Nana</title>
-<meta name="description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF no Mercado Livre. Corre que acaba!">
+<meta name="description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
 <meta property="og:title" content="Garimpos da Nana 🌙💎 Achadinhos de Black Friday">
-<meta property="og:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF no Mercado Livre. Corre que acaba!">
+<meta property="og:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
 <meta property="og:type" content="website">
 <meta name="twitter:title" content="Garimpos da Nana 🌙💎 Achadinhos de Black Friday">
-<meta name="twitter:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF no Mercado Livre. Corre que acaba!">
+<meta name="twitter:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -46,6 +46,12 @@ h1 span{color:var(--pink)}
 .hero{display:flex;align-items:center;gap:clamp(18px,3vw,36px);flex-wrap:wrap}
 .logo{width:clamp(120px,16vw,170px);aspect-ratio:1;flex:none;border-radius:50%;box-shadow:0 0 0 4px var(--pink),0 10px 30px rgba(0,0,0,.35)}
 .hero>div{flex:1 1 300px}
+.ask{flex:0 1 300px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);border-radius:18px;padding:18px}
+.askt{font:900 20px/1.2 Archivo,sans-serif;margin:0 0 6px;color:#fff}
+.askd{margin:0 0 14px;font-size:15px;color:#e9dbe1}
+.wa{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 14px;border-radius:12px;background:#25d366;color:#0b2e17;font:900 16px/1.2 Archivo,sans-serif;text-decoration:none}
+.wa:hover{background:#1fbe5b}.wa:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+@media(max-width:700px){.ask{flex:1 1 100%}}
 .tools{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .tools .band{padding-block:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .chips{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%;padding:2px}
@@ -88,9 +94,15 @@ footer p{margin:0 0 8px;font-size:15px}
     <div class="hero"><img class="logo" src="logo.png" alt="Garimpos da Nana: achadinhos, ofertas e cupons"><div>
     <span class="bf">BLACK FRIDAY</span>
     <h1>Garimpos da <span>Nana</span></h1>
-    <p class="lead">As melhores ofertas do Mercado Livre que eu garimpei pra você: perfumes, beleza, corpo e banho, cabelo e casa. Toque em “Comprar” e vá direto pro produto.</p>
+    <p class="lead">Ofertas de verdade que eu garimpei pra você: perfumes, beleza, corpo e banho, cabelo, casa e muito mais. Escolha o seu e toque em “Comprar agora”.</p>
     <div class="stats" id="stats"></div>
-    </div></div>
+    </div>
+    <aside class="ask">
+      <p class="askt">Procurando algo específico?</p>
+      <p class="askd">Me chama no WhatsApp que eu garimpo o melhor preço pra você 💎</p>
+      <a class="wa" href="https://wa.me/5511932800449?text=Oi%20Nana!%20Quero%20que%20voc%C3%AA%20garimpe%20um%20produto%20pra%20mim%3A%20" target="_blank" rel="noopener">Quero um produto específico</a>
+    </aside>
+    </div>
   </div></div>
 </header>
 
@@ -105,7 +117,7 @@ footer p{margin:0 0 8px;font-size:15px}
 </div></div>
 
 <main class="band"><div class="wrap">
-  <p class="note">Preços conferidos em 27/11/2026 à noite. Promoções e cupons podem mudar ou acabar a qualquer momento: confira o valor final no Mercado Livre.</p>
+  <p class="note">Preços conferidos em 27/11/2026 à noite. Promoções e cupons podem mudar ou acabar a qualquer momento: confira o valor final na loja antes de comprar.</p>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty">Nenhum produto encontrado. Tente outra busca ou categoria.</p>
 </div></main>
@@ -118,8 +130,8 @@ footer p{margin:0 0 8px;font-size:15px}
   </div>
   <div>
     <h2>Transparência</h2>
-    <p>Os links desta página são de afiliada do Mercado Livre. Você não paga nada a mais por isso, e ainda ajuda a Nana a continuar garimpando.</p>
-    <p>Compra, entrega e garantia são feitas direto pelo Mercado Livre.</p>
+    <p>Os links desta página são de afiliada. Você não paga nada a mais por isso, e ainda ajuda a Nana a continuar garimpando.</p>
+    <p>Compra, entrega e garantia são feitas direto pela loja de cada produto.</p>
   </div>
 </div></footer>
 
