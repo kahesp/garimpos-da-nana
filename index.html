@@ -48,12 +48,13 @@ h1 span{color:var(--pink)}
 .hero>div{flex:1 1 300px}
 .tools{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .tools .band{padding-block:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 420px;padding:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%;padding:2px}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}}
 .chip{flex:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;padding:0 16px;height:44px;border-radius:999px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
 .chip:focus-visible,.ctl:focus-visible,.buy:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
 .ctl{height:44px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:16px Inter,sans-serif;padding:0 12px}
-#q{flex:1 1 200px}
+#q{flex:1 1 260px}
 #sort{flex:0 1 210px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .2s}
