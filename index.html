@@ -71,7 +71,7 @@ h1 span{color:var(--pink)}
 .price{font:900 28px/1 Archivo,sans-serif;white-space:nowrap}
 .price small{font:600 13px Inter,sans-serif;color:var(--pinkd);margin-left:6px}
 .save{font-size:13px;color:var(--pinkd);font-weight:600}
-.buy{margin-top:auto;display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:var(--pink);color:#fff;text-decoration:none;font:700 16px Archivo,sans-serif}
+.buy{margin-top:auto;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;min-height:48px;padding:8px 14px;border-radius:12px;background:var(--pink);color:#fff;text-decoration:none;font:700 16px Archivo,sans-serif}
 .buy:hover{background:#cf2560}
 .empty{text-align:center;color:var(--mute);padding:48px 0;display:none}
 .note{font-size:13px;color:var(--mute);margin:0 0 16px}
@@ -154,7 +154,7 @@ function draw(){
       <span class="old">de ${brl(p.o)}</span>
       <span class="price">${brl(p.p)}${p.note?`<small>${esc(p.note)}</small>`:""}</span>
       <span class="save">Economia de ${brl(p.o-p.p)}</span>
-      <a class="buy" href="${esc(p.u)}" target="_blank" rel="noopener">Comprar no Mercado Livre</a>
+      <a class="buy" href="${esc(p.u)}" target="_blank" rel="noopener">Comprar agora</a>
     </div></article>`).join("");
   empty.style.display=L.length?"none":"block";
 }
