@@ -86,6 +86,25 @@ footer .band{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,
 footer h2{font:900 26px/1.1 Archivo,sans-serif;color:#fff;margin:0 0 8px}
 footer p{margin:0 0 8px;font-size:15px}
 .ig{display:inline-flex;align-items:center;height:48px;padding:0 20px;border-radius:12px;background:var(--tag);color:#120d0f;font:900 16px Archivo,sans-serif;text-decoration:none;margin-top:6px}
+
+@media(max-width:600px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{border-radius:14px}
+.body{padding:10px 10px 12px;gap:4px}
+.brand{font-size:12px}
+.name{font-size:14px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.old{font-size:12px}
+.price{font-size:21px}
+.price small{display:block;margin:2px 0 0;font-size:12px}
+.save{font-size:12px}
+.buy{min-height:40px;font-size:14px;border-radius:10px;padding:6px 8px}
+.off{top:8px;left:8px;font-size:13px;padding:6px 7px 5px}
+.tools .band{padding-block:8px;gap:8px}
+.chip{height:38px;padding:0 13px;font-size:13px}
+#q{flex:1 1 55%;height:40px}
+#sort{flex:1 1 35%;height:40px;font-size:14px}
+main.band{padding-top:14px}
+}
 </style>
 </head>
 <body>
