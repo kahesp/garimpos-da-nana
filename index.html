@@ -118,13 +118,43 @@ header::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.
 @keyframes twinkle2{0%,100%{opacity:.0}50%{opacity:.9}}
 header .band{padding-top:clamp(48px,5vw,68px);position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){header::after,.lights::before,.lights::after{animation:none}.lights::after{opacity:0}}
+
+/* NATAL v2 */
+:root{--red:#d9253f;--green:#146c43;--gold:#ffd166}
+h1 span{color:var(--gold);text-shadow:0 2px 0 rgba(0,0,0,.25)}
+header{border-bottom:8px solid transparent;border-image:repeating-linear-gradient(135deg,#d9253f 0 10px,#fff 10px 20px) 8}
+.hill{position:absolute;left:0;right:0;bottom:0;height:22px;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 22'%3E%3Cpath d='M0 22V13Q30 1 60 13T120 13V22Z' fill='%23f5f9ff'/%3E%3C/svg%3E") repeat-x bottom/120px 22px;opacity:.95}
+header .band{padding-bottom:clamp(40px,4vw,56px)}
+.lights i{position:absolute;top:30px;width:1.5px;height:14px;background:rgba(255,255,255,.55);transform-origin:top;animation:sway 3.6s ease-in-out infinite}
+.lights i::after{content:"";position:absolute;left:-11px;top:13px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.85) 0 9%,transparent 10%),var(--c);box-shadow:inset -3px -4px 7px rgba(0,0,0,.3),0 3px 8px rgba(0,0,0,.25)}
+.lights i::before{content:"";position:absolute;left:-4px;top:9px;width:9px;height:6px;border-radius:2px;background:#e9c46a;z-index:1}
+@keyframes sway{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-5deg)}}
+@media(max-width:700px){.lights i:nth-child(n+4){display:none}}
+.lw{position:relative;flex:none;display:inline-block;line-height:0}
+.hat{position:absolute;width:clamp(58px,8vw,84px);top:calc(clamp(58px,8vw,84px) * -.36);right:calc(clamp(58px,8vw,84px) * -.2);transform:rotate(16deg);filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.tools{border-bottom:3px solid transparent;border-image:repeating-linear-gradient(135deg,var(--red) 0 10px,#fff 10px 20px) 3}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green)}
+.chip:hover{border-color:var(--red)}
+.card::after{content:"";position:absolute;left:0;right:0;top:0;height:5px;z-index:1;background:repeating-linear-gradient(135deg,#d9253f 0 8px,#fff 8px 16px)}
+.off{background:var(--red);color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.2);top:16px}
+.off::before{background:var(--card)}
+.buy{background:linear-gradient(180deg,#e03a52,#b50f2a);box-shadow:0 3px 0 #8a0b20}
+.buy:hover{background:linear-gradient(180deg,#e94a60,#c01530)}
+.buy::before{content:"🎁";margin-right:6px}
+.price small,.save{color:var(--green)}
+.sec{font:900 clamp(21px,3vw,30px)/1.2 Archivo,sans-serif;margin:0 0 6px;text-align:center}
+.note{text-align:center}
+footer{background:linear-gradient(135deg,#0f4a35,#5a0f2a);border-top:8px solid transparent;border-image:repeating-linear-gradient(135deg,#d9253f 0 10px,#fff 10px 20px) 8}
+@media(max-width:600px){.off{top:13px}.sec{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.lights i{animation:none;transform:rotate(0)}}
 </style>
 </head>
 <body>
 <header>
-  <div class="lights" aria-hidden="true"></div>
+  <div class="lights" aria-hidden="true"><i style="left:4%;--c:#d9253f;animation-delay:-0.3s"></i><i style="left:24%;--c:#ffd166;animation-delay:-1.4s"></i><i style="left:42%;--c:#2fb57a;animation-delay:-2.2s"></i><i style="left:64%;--c:#60a5fa;animation-delay:-0.9s"></i><i style="left:82%;--c:#d9253f;animation-delay:-1.9s"></i><i style="left:95%;--c:#ffd166;animation-delay:-2.8s"></i></div>
+  <div class="hill" aria-hidden="true"></div>
   <div class="band"><div class="wrap">
-    <div class="hero"><img class="logo" src="logo.png" alt="Garimpos da Nana: achadinhos, ofertas e cupons"><div>
+    <div class="hero"><span class="lw"><img class="logo" src="logo.png" alt="Garimpos da Nana: achadinhos, ofertas e cupons"><svg class="hat" viewBox="0 0 70 62" aria-hidden="true"><path d="M6 50Q18 6 54 6Q46 28 64 50Z" fill="#d9253f"/><path d="M14 38Q30 14 52 12" stroke="#ff7b8a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/><rect x="2" y="44" width="66" height="15" rx="7.5" fill="#fff"/><circle cx="54" cy="8" r="8" fill="#fff"/></svg></span><div>
     <span class="bf">🎄 ESPECIAL DE NATAL</span>
     <h1>Garimpos da <span>Nana</span></h1>
     <p class="lead">Ofertas de verdade que eu garimpei pra você: presentes de Natal, perfumes, beleza, casa e muito mais. Escolha o seu e toque em “Comprar agora”.</p>
@@ -150,6 +180,7 @@ header .band{padding-top:clamp(48px,5vw,68px);position:relative;z-index:1}
 </div></div>
 
 <main class="band"><div class="wrap">
+  <h2 class="sec">🎄 Achadinhos de Natal garimpados pra você 🎁</h2>
   <p class="note">Preços conferidos na hora em que cada oferta foi publicada. Promoções e cupons podem mudar ou acabar a qualquer momento: confira o valor final na loja antes de comprar.</p>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty">Nenhuma oferta por aqui agora. Tente outra busca ou categoria, ou volte mais tarde: tem garimpo novo todo dia 💎</p>
