@@ -13,12 +13,12 @@
 <meta name="twitter:image" content="https://garimpos-da-nana.vercel.app/thumb.jpg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Garimpos da Nana</title>
-<meta name="description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
-<meta property="og:title" content="Garimpos da Nana 🌙💎 Achadinhos de Black Friday">
-<meta property="og:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
+<meta name="description" content="Achadinhos e ofertas e presentes de Natal garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
+<meta property="og:title" content="Garimpos da Nana 🌙💎 Achadinhos de Natal 🎄">
+<meta property="og:description" content="Achadinhos e ofertas e presentes de Natal garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
 <meta property="og:type" content="website">
-<meta name="twitter:title" content="Garimpos da Nana 🌙💎 Achadinhos de Black Friday">
-<meta name="twitter:description" content="Achadinhos e ofertas de Black Friday garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
+<meta name="twitter:title" content="Garimpos da Nana 🌙💎 Achadinhos de Natal 🎄">
+<meta name="twitter:description" content="Achadinhos e ofertas e presentes de Natal garimpados pela Nana 💎 Perfumes, beleza, cabelo e casa com até 60% OFF. Corre que acaba!">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -105,15 +105,29 @@ footer p{margin:0 0 8px;font-size:15px}
 #sort{flex:1 1 35%;height:40px;font-size:14px}
 main.band{padding-top:14px}
 }
+
+/* NATAL */
+header{background:linear-gradient(135deg,#8c1228 0%,#5a0f2a 45%,#0f4a35 100%)}
+.bf{background:linear-gradient(90deg,#ffd166,#ffb703)}
+header::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.8;background-image:radial-gradient(circle,#fff 1.6px,transparent 2.4px),radial-gradient(circle,#fff 1.2px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.8) 2.2px,transparent 3px);background-size:130px 130px,210px 210px,320px 320px;background-position:0 0,40px 60px,90px 30px;animation:snow 22s linear infinite}
+@keyframes snow{to{background-position:30px 130px,0 270px,60px 350px}}
+.lights{position:absolute;left:0;right:0;top:0;height:40px;z-index:2;pointer-events:none;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)) 0 9px/100% 2px no-repeat}
+.lights::before,.lights::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 16px 22px,#ff4d5a 6px,transparent 7px),radial-gradient(circle at 56px 24px,#ffd166 6px,transparent 7px),radial-gradient(circle at 96px 22px,#4ade80 6px,transparent 7px),radial-gradient(circle at 136px 24px,#60a5fa 6px,transparent 7px);background-size:160px 40px;filter:drop-shadow(0 0 6px currentColor);animation:twinkle 2.4s ease-in-out infinite}
+.lights::after{background-position:80px 0;animation-delay:1.2s;opacity:.0;animation-name:twinkle2}
+@keyframes twinkle{50%{opacity:.45}}
+@keyframes twinkle2{0%,100%{opacity:.0}50%{opacity:.9}}
+header .band{padding-top:clamp(48px,5vw,68px);position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){header::after,.lights::before,.lights::after{animation:none}.lights::after{opacity:0}}
 </style>
 </head>
 <body>
 <header>
+  <div class="lights" aria-hidden="true"></div>
   <div class="band"><div class="wrap">
     <div class="hero"><img class="logo" src="logo.png" alt="Garimpos da Nana: achadinhos, ofertas e cupons"><div>
-    <span class="bf">BLACK FRIDAY</span>
+    <span class="bf">🎄 ESPECIAL DE NATAL</span>
     <h1>Garimpos da <span>Nana</span></h1>
-    <p class="lead">Ofertas de verdade que eu garimpei pra você: perfumes, beleza, corpo e banho, cabelo, casa e muito mais. Escolha o seu e toque em “Comprar agora”.</p>
+    <p class="lead">Ofertas de verdade que eu garimpei pra você: presentes de Natal, perfumes, beleza, casa e muito mais. Escolha o seu e toque em “Comprar agora”.</p>
     <div class="stats" id="stats"></div>
     </div>
     <aside class="ask">
@@ -136,7 +150,7 @@ main.band{padding-top:14px}
 </div></div>
 
 <main class="band"><div class="wrap">
-  <p class="note">Preços conferidos em 27/11/2026 à noite. Promoções e cupons podem mudar ou acabar a qualquer momento: confira o valor final na loja antes de comprar.</p>
+  <p class="note">Preços conferidos na hora em que cada oferta foi publicada. Promoções e cupons podem mudar ou acabar a qualquer momento: confira o valor final na loja antes de comprar.</p>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty">Nenhuma oferta por aqui agora. Tente outra busca ou categoria, ou volte mais tarde: tem garimpo novo todo dia 💎</p>
 </div></main>
